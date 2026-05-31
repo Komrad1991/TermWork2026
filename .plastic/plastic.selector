@@ -1,0 +1,4 @@
+repository "Kursach 2D/Kursach 2D@10170838823728@cloud"
+  path "/"
+    br "/main"
+    co "/main"

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82eacf22d6dbadb4f8ad5e2a988111ad, type: 3}
+  m_Name: New RP Asset
+  m_EditorClassIdentifier: Assembly-CSharp::RPAsset
+  _defaultMaterial: {fileID: 2100000, guid: 5b0b7a44ff3271e4da13729a26676525, type: 2}
+  _lightShader: {fileID: 4800000, guid: f87801771ea6e9347b21da0dc8d22213, type: 3}
+  _pixelUpscaleShader: {fileID: 4800000, guid: cc34a61f3e433de409d60e2a123f0344, type: 3}
+  _pixelScale: 8
+  _pixelsPerUnit: 61
+  _debugColoredShadows: 1
